@@ -1,0 +1,89 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:rgb(251, 228, 228);
+}
+
+h2{
+    color: #0f123e;
+    text-align: center;
+    font-family: cursive;
+}
+
+/* CONTENEDOR */
+.layout{
+    width:100%;
+    height:600px;
+    position:relative;
+}
+
+/* BARRA SUPERIOR */
+.top{
+    position:absolute;
+    top:0;
+    left:20px;
+    right:20px;
+    height:60px;
+    background:#9be220;
+}
+
+/* COLUMNA GRIS */
+.left{
+    position:absolute;
+    top:80px;
+    left:20px;
+    width:35%;
+    height:260px;
+    background:#d9d9d9;
+}
+
+/* PANEL AZUL */
+.right{
+    position:absolute;
+    top:80px;
+    right:20px;
+    width:55%;
+    height:260px;
+    background:#900030;
+}
+
+/* CAJAS INTERNAS */
+.box{
+    position:absolute;
+    left:10px;
+    right:10px;
+    height:110px;
+    background:#c6649b;
+}
+
+.top-box{
+    top:10px;
+}
+
+.bottom-box{
+    bottom:10px;
+}
+
+/* BLOQUE ROJO */
+.rectagulo{
+    position:absolute;
+    top:360px;
+    left:20px;
+    right:20px;
+    height:170px;
+    background:#7e2aa5;
+}
+
+/* FOOTER*/
+.bottom{
+    position:absolute;
+    bottom:0;
+    left:0;
+    right:0;
+    height:40px;
+    background:#a67edf;
+}
